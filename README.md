@@ -3,7 +3,7 @@
 
 Building scalable web applications, REST APIs, and data-driven software solutions with a focus on clean architecture and reliable user experiences.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://sparshkayasth11.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-facial.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sparshkayasth11)
 
 ---
@@ -52,5 +52,5 @@ Building scalable web applications, REST APIs, and data-driven software solution
 ---
 
 ### Contact & Links
-* **Portfolio:** [sparshkayasth11.github.io/portfolio](https://sparshkayasth11.github.io/portfolio/)
+* **Portfolio:** [portfolio-facial.vercel.app](https://portfolio-facial.vercel.app/)
 * **GitHub:** [github.com/Sparshkayasth11](https://github.com/Sparshkayasth11)
