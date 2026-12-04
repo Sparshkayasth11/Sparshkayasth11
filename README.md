@@ -1,60 +1,56 @@
 # Sparsh Srivastava
-**Software Developer | Full-Stack Web & AI Engineering**
+**B.Tech in Artificial Intelligence & Data Science | Full-Stack Web & AI Developer**
 
-Shipping production-ready web applications, RESTful APIs, and automated software workflows. Experienced in building end-to-end systems from UI architecture to backend deployment.
+Building scalable web applications, REST APIs, and data-driven software solutions with a focus on clean architecture and reliable user experiences.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-facial.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sparshkayasth11)
 
 ---
 
-### About
-* **Full-Stack & AI Developer** pursuing B.Tech in Artificial Intelligence & Data Science (JNCT), focused on building scalable web products and practical developer tools.
-* Experienced across the complete software lifecycle—system design, frontend engineering, backend API development, authentication flows, and cloud deployment.
-* Actively building collaborative multi-tenant web applications and open to **Software Engineering / Full-Stack Internship & Developer roles**.
+### Summary
+* Undergraduate engineering student specializing in **Artificial Intelligence & Data Science**, experienced in designing, developing, and deploying end-to-end web applications.
+* Skilled in building responsive frontend interfaces, RESTful backend services, authentication workflows, and automated data-processing pipelines.
+* Focused on clean code, modular design, and shipping production-ready software.
 
 ---
 
-### Experience
+### Technical Skills
 
-#### Software Development Intern — *[Company / Organization Name]*
-*[Month Year] – [Month Year] | Remote / Location*
-* Built and maintained responsive frontend components and integrated RESTful backend APIs for production workflows.
-* Collaborated with team members using Git/GitHub pull requests, debugging issues, and optimizing application performance.
-* *(Apne internship project ka 1 specific impact ya feature yahan add karein)*
-
----
-
-### Core Stack & Engineering Tools
-
-| Domain | Technologies |
+| Category | Technologies & Tools |
 | :--- | :--- |
 | **Languages** | Python, JavaScript (ES6+), SQL, HTML5, CSS3 |
-| **Frontend Engineering** | React, Vite, Context API, Responsive UI/UX |
-| **Backend & APIs** | FastAPI, RESTful Services, Pydantic, Web Scraping (BeautifulSoup4) |
-| **AI & Computer Vision** | OpenCV, NumPy, MediaPipe |
-| **Deployment & Workflow** | Git, GitHub, Vercel, Render, Firebase, Google Apps Script |
+| **Frontend** | React, Vite, Responsive UI Design |
+| **Backend & APIs** | FastAPI, RESTful APIs, Pydantic, BeautifulSoup4 |
+| **Data & Computer Vision** | OpenCV, NumPy, MediaPipe |
+| **Cloud, DevOps & Tools** | Git, GitHub, Vercel, Render, Firebase, Google Apps Script, VS Code |
 
 ---
 
-### Production & Key Projects
+### Selected Projects
 
-#### [AI & DS Department Portal](https://ai-ds-portal.vercel.app/) — *Full-Stack Web Platform*
-* Architected and deployed a centralized academic management and LMS dashboard used for curriculum tracking, timetables, CO-PO/PSO mapping, and placement workflows.
-* Implemented role-based student/faculty authentication and an integrated AI assistant.
+#### 1. [AI & Data Science Department Portal](https://ai-ds-portal.vercel.app/)
+*Developed a centralized academic management platform for students and faculty.*
+* Implemented semester-wise curriculum tracking, timetables, CO-PO/PSO mapping, placement modules, and role-based authentication.
+* **Stack:** React, JavaScript, Vercel
 
-#### [JobSphere AI](https://frontend-facial.vercel.app/) — *Recruitment & Resume Platform*
-* Developed an end-to-end hiring platform featuring candidate onboarding, email OTP verification, password recovery, and an administrative management console.
-* Deployed decoupled frontend and backend services across Vercel and Render.
+#### 2. [JobSphere AI](https://frontend-facial.vercel.app/)
+*Built a full-stack recruitment and resume management web application.*
+* Engineered candidate onboarding, email OTP verification, password recovery workflows, and an administrative dashboard.
+* **Stack:** React, Python, REST APIs, Vercel, Render
 
-#### [CodeAuthentic AI](https://code-authentic-ai.vercel.app/) — *Automated Inspection & Scraping Tool*
-* Engineered a fast URL and repository inspection service using FastAPI, BeautifulSoup4, and Pydantic for structured data extraction and validation.
+#### 3. [CodeAuthentic AI](https://code-authentic-ai.vercel.app/)
+*Created an automated web scraping and repository/URL inspection tool.*
+* Designed structured data extraction and validation pipelines using FastAPI, BeautifulSoup4, and Pydantic.
+* **Stack:** Python, FastAPI, BeautifulSoup4, Pydantic, Vercel, Render
 
-#### [Automated Course & Credential System](https://online-course-completions-vfwi.vercel.app/) — *EdTech Workflow App*
-* Built a sequential learning platform with module locking, quizzes, and automated PDF certificate generation powered by Google Sheets and Apps Script.
+#### 4. [Automated Course Completion & Certificate System](https://online-course-completions-vfwi.vercel.app/)
+*Built an interactive learning portal with automated credential generation.*
+* Integrated sequential module unlocking, assessments, and instant PDF certificate delivery backed by Google Sheets and Apps Script.
+* **Stack:** JavaScript, Google Apps Script, Google Sheets, Vercel
 
 ---
 
-### Let's Connect
+### Contact & Links
 * **Portfolio:** [portfolio-facial.vercel.app](https://portfolio-facial.vercel.app/)
 * **GitHub:** [github.com/Sparshkayasth11](https://github.com/Sparshkayasth11)
